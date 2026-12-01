@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Emna Barhoumi, Business Computing student and aspiring Business Analyst.">
+<title>Emna Barhoumi | Portfolio</title>
+<style>
+:root{--ink:#17243a;--muted:#64748b;--blue:#3157d5;--pale:#eef2ff;--line:#e5eaf2;--white:#fff;--bg:#f8faff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--blue)}
+.links{display:flex;gap:25px;color:#526078;font-size:.94rem}.links a:hover{color:var(--blue)}
+.hero{padding:95px 0 85px;background:radial-gradient(circle at 85% 20%,#dfe7ff 0,transparent 30%),linear-gradient(135deg,#fff 0%,#f2f5ff 100%)}
+.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:55px;align-items:center}
+.eyebrow{display:inline-block;color:var(--blue);background:#e8edff;padding:7px 13px;border-radius:99px;font-size:.83rem;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-.055em;margin:20px 0 15px}
+h1 span{color:var(--blue)}.lead{font-size:1.18rem;color:#526078;max-width:650px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 19px;border-radius:10px;background:var(--blue);color:white;font-weight:700;display:inline-block}.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}
+.profile-card{background:white;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 20px 55px rgba(31,54,105,.08);text-align:center}
+.avatar{width:112px;height:112px;margin:0 auto 17px;border-radius:50%;background:linear-gradient(135deg,#3157d5,#8da5ff);display:grid;place-items:center;color:white;font-size:2.5rem;font-weight:800}
+.profile-card h2{margin:8px 0 2px;font-size:1.35rem}.profile-card p{margin:0;color:var(--muted);font-size:.94rem}
+section{padding:78px 0}.section-head{max-width:680px;margin-bottom:32px}.kicker{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}
+h2.section-title{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.15;margin:8px 0 12px;letter-spacing:-.035em}
+.sub{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px}
+.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:27px}
+.panel p{margin-top:0;color:#526078}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{background:var(--pale);padding:17px;border-radius:13px}.fact strong{display:block;color:var(--blue);font-size:1.12rem}.fact span{font-size:.88rem;color:#526078}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.skill-card,.project{background:white;border:1px solid var(--line);border-radius:17px;padding:23px}
+.skill-card h3,.project h3{margin:0 0 12px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{background:var(--pale);color:#304caa;border-radius:99px;padding:6px 11px;font-size:.84rem;font-weight:650}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.project .num{color:var(--blue);font-size:.8rem;font-weight:800;letter-spacing:.1em}.project p{color:var(--muted);font-size:.94rem}
+.project small{color:#53617a;font-weight:700}
+.education{display:grid;grid-template-columns:12px 1fr;gap:17px;align-items:stretch}.timeline{background:var(--blue);border-radius:99px}
+.education .panel{padding:22px}.education h3{margin:0}.education p{margin:4px 0;color:var(--muted)}
+.contact-box{background:#17243a;color:white;border-radius:24px;padding:40px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-box p{color:#c6d0e2;margin-bottom:0}.contact-box .btn{background:white;color:#17243a;white-space:nowrap}
+footer{padding:28px 0;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media(max-width:760px){.links{gap:12px;font-size:.82rem}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.profile-card{max-width:340px}.skills,.projects{grid-template-columns:1fr 1fr}.contact-box{display:block}.contact-box .btn{margin-top:20px}}
+@media(max-width:520px){nav{height:auto;padding:17px 0;align-items:flex-start;flex-direction:column}.links{flex-wrap:wrap}.skills,.projects{grid-template-columns:1fr}.contact-box{padding:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">EMNA<span>.</span></a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">BUSINESS COMPUTING STUDENT</span>
+<h1>Hello, I'm<br><span>Emna Barhoumi.</span></h1>
+<p class="lead">Aspiring Business Analyst interested in data analysis, problem-solving and the connection between business and technology.</p>
+<div class="actions"><a class="btn" href="#projects">Explore my projects</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+</div>
+<div class="profile-card"><div class="avatar">EB</div><h2>Emna Barhoumi</h2><p>ESEN · Tunisia</p><p style="margin-top:14px">Organized · Ambitious · Persevering</p></div>
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="kicker">01 / About me</div><h2 class="section-title">A little about my journey</h2><p class="sub">Business, technology and continuous learning.</p></div>
+<div class="about-grid">
+<div class="panel"><p>I am a second-year Business Computing student at ESEN. I am interested in understanding business needs, analyzing information and finding suitable solutions through technology.</p><p>My professional goal is to become a Business Analyst and continue developing my analytical, technical and communication skills through academic projects, practical experience and further studies.</p></div>
+<div class="facts"><div class="fact"><strong>2nd year</strong><span>Licence in Business Computing</span></div><div class="fact"><strong>ESEN</strong><span>University</span></div><div class="fact"><strong>Goal</strong><span>Business Analyst</span></div><div class="fact"><strong>Focus</strong><span>Data & problem-solving</span></div></div>
+</div></div></section>
+
+<section id="skills" style="background:#f0f3fb"><div class="wrap">
+<div class="section-head"><div class="kicker">02 / Skills</div><h2 class="section-title">What I am learning and developing</h2><p class="sub">A growing skill set built through coursework and practice.</p></div>
+<div class="skills">
+<div class="skill-card"><h3>Programming & Web</h3><div class="tags"><span class="tag">Python · Intermediate</span><span class="tag">Java · Beginner</span><span class="tag">JavaScript · Beginner</span><span class="tag">HTML & CSS · Good</span></div></div>
+<div class="skill-card"><h3>Data & Databases</h3><div class="tags"><span class="tag">SQL · Good</span><span class="tag">Data analysis</span><span class="tag">Problem-solving</span></div></div>
+<div class="skill-card"><h3>Soft skills & languages</h3><div class="tags"><span class="tag">Organization</span><span class="tag">Leadership</span><span class="tag">Communication</span><span class="tag">Arabic</span><span class="tag">French</span><span class="tag">English</span><span class="tag">Spanish</span><span class="tag">Turkish</span></div></div>
+</div></div></section>
+
+<section id="projects"><div class="wrap">
+<div class="section-head"><div class="kicker">03 / Projects</div><h2 class="section-title">Selected academic work</h2><p class="sub">A selection of topics and exercises from my studies. Project details and links can be added as the work is published.</p></div>
+<div class="projects">
+<article class="project"><div class="num">PROJECT 01</div><h3>Digital Economy & Agriculture</h3><p>Academic project exploring the digital transformation of Tunisia's agricultural sector, including the traditional olive oil value chain.</p><small>Digital economy · Research · Agriculture</small></article>
+<article class="project"><div class="num">PROJECT 02</div><h3>Escape Room – Social Media</h3><p>Social media project focused on presenting an escape room concept and planning launch content and calls to action.</p><small>Social media · Content planning</small></article>
+<article class="project"><div class="num">PROJECT 03</div><h3>Java Programming Exercises</h3><p>Beginner object-oriented programming practice using classes such as Triangle, Circle and Rectangle.</p><small>Java · OOP fundamentals</small></article>
+</div></div></section>
+
+<section id="education" style="background:#f0f3fb"><div class="wrap">
+<div class="section-head"><div class="kicker">04 / Education</div><h2 class="section-title">My academic background</h2></div>
+<div class="education"><div class="timeline"></div><div class="panel"><h3>Licence in Business Computing</h3><p>Second-year student · ESEN · Tunisia</p><p>Academic focus: business computing, programming, databases and digital technologies.</p></div></div>
+<div class="education" style="margin-top:16px"><div class="timeline"></div><div class="panel"><h3>Baccalaureate in Mathematics</h3><p>Tunisia</p></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact-box"><div><div class="kicker" style="color:#aebfff">05 / Contact</div><h2 class="section-title" style="color:white">Let's connect.</h2><p>I am open to learning opportunities, internships and professional connections.</p></div><a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">Find me on LinkedIn</a></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Emna Barhoumi · Personal Portfolio</div></footer>
+</body></html>
